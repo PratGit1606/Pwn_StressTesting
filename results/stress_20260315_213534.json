@@ -1,0 +1,1612 @@
+[
+  {
+    "label": "stepped_40",
+    "n_users": 40,
+    "wall_time": 36.41346690100181,
+    "containers": [
+      {
+        "user": 1,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 2.7202500630010036,
+        "teardown_s": 3.597177082003327,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 2,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 3.0424960109958192,
+        "teardown_s": 3.5316574970056536,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 3,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 3.01186911300465,
+        "teardown_s": 3.684243042000162,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 4,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 2.994288989000779,
+        "teardown_s": 3.519411080000282,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 5,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 3.1027839579983265,
+        "teardown_s": 3.4730845660014893,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 6,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 2.9932530770020094,
+        "teardown_s": 3.556366930999502,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 7,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 2.8261298760044156,
+        "teardown_s": 3.8055042309933924,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 8,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 2.5571833479989436,
+        "teardown_s": 4.075315283000236,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 9,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 2.4153270370006794,
+        "teardown_s": 4.037026434998552,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 10,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 2.4090624840027886,
+        "teardown_s": 4.142301801002759,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 11,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 12,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 13,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 14,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 15,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 16,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 17,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 18,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 19,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 20,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 21,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 22,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 23,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 24,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 4.229991659994994,
+        "teardown_s": 15.816210969998792,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 25,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 4.710500747998594,
+        "teardown_s": 14.930108868000389,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 26,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 5.372219894001319,
+        "teardown_s": 13.348291695001535,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 27,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 20.047612433998438,
+        "teardown_s": 3.466936511998938,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 28,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 18.27096781400178,
+        "teardown_s": 3.6240268839974306,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 29,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 17.60872892900079,
+        "teardown_s": 3.8770704189955723,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 30,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 17.020664554998802,
+        "teardown_s": 3.526661897994927,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 31,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 16.685797662001278,
+        "teardown_s": 4.0918782869994175,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 32,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 16.08145685600175,
+        "teardown_s": 4.065992891999485,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 33,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 15.76808100299968,
+        "teardown_s": 3.8413867659983225,
+        "start_error": null,
+        "stop_error": "http_200"
+      },
+      {
+        "user": 34,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 35,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 36,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 37,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 38,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 39,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      },
+      {
+        "user": 40,
+        "start_ok": false,
+        "stop_ok": false,
+        "spin_up_s": null,
+        "teardown_s": null,
+        "start_error": "login_failed",
+        "stop_error": null
+      }
+    ],
+    "infra_peaks": {
+      "pg_max_conns": 1,
+      "redis_max_mb": 2.5122909545898438,
+      "btrfs_subvols": 140,
+      "btrfs_min_free_gb": 253.98433303833008,
+      "peak_workspaces": 0
+    },
+    "db_load": [
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.16072353300114628,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.20026805600355146,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.32944433899683645,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.33076828900084365,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.6610041219973937,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5860150560038164,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.7693511609977577,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.8637060910041328,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.9517349999950966,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.6539403170027072,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.7079121030037641,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.266839762996824,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5686566790027427,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.8374764879990835,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.6697407060055411,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.7322582120032166,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.6436406670036376,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.9828632150019985,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.933218605001457,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.795622920995811,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 2.665940960003354,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 2.472831099999894,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.13780389499879675,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 2.7121707270052866,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 1.060303066005872,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.12000314100441756,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.12105935599538498,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.14302254100039136,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.6518183640000643,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.1473207060043933,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.8380013280038838,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.9097894480000832,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 2.3307970780006144,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.47043242099607596,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 2.3425583580028615,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5247896979999496,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.19445254900347209,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.6764955570033635,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.6599276989945793,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.944883440999547,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.6418728859935072,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.6339430980006,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.16339107900421368,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5748503150025499,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.851542699005222,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.15162585300276987,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.8615091150059015,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.17302466700493824,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.807363592000911,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.6113582819962176,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.8417819259993848,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.24003541099955328,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.19448052599909715,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5555741639982443,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.459283077994769,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.20038823999493616,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.1455746259962325,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.20180328000424197,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.1553090660017915,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.870574446998944,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.15588928199576912,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.8669985880042077,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.9174488769931486,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.18088224900566274,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.634829239003011,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.14634389500133693,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.6557136100018397,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.816596541000763,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.1493253549997462,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.6788166810001712,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.14843467299942859,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.1426428240010864,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.16751363899675198,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.42710543899738695,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.8982638960005715,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.9635897740008659,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.6259797800012166,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.74212509499921,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.16293104099895572,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.4534981959950528,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.8720243880015914,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.1882748089992674,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.603433700001915,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.7637853830019594,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.48826348599686753,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.5201235089989495,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5358352039984311,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.6871351439986029,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.7517840170039563,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.13820976299757604,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.4651929999963613,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.5882556270007626,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.21758250400307588,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.17932611599826487,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5725797679988318,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.899876673000108,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5650581270019757,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5195037450030213,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5365504509973107,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.17117972699634265,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5376664829964284,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.18837339300080203,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.1693154240056174,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.7533687870018184,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.7729236619998119,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.17110605299967574,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.8715679639935843,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.12432819399691653,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.1610462250027922,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.5670954119996168,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.6496436680026818,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.1884907950006891,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.4617830459974357,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.8268006060025073,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.18189075599366333,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.5828157819996704,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.48773118200188037,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.7384877410004265,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5276151110010687,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.5999206579945167,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.853134315002535,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.6038589899981162,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.4771303279994754,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.1507886459949077,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.12322389499604469,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.6787572870016447,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.5528472750011133,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.16900482000346528,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.19751222000195412,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.7014613339997595,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.11060655600158498,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.18000624400156084,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.8102688529979787,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.16364991199952783,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.6278758389962604,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.1897708890028298,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.4966425500024343,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5071189630034496,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.6840948469980503,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.1959054280014243,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.25859784899512306,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.933531437003694,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5178969469998265,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5447447920014383,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.5559285749986884,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.14076129599561682,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.9480120570005965,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.6434169860003749,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.9462807579984656,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.1240819719969295,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.8713537160001579,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.12883136700111208,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.8536997760020313,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.14995621900015976,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.7750431500026025,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.4173769560002256,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.7808983540016925,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.19651742099813418,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.6254476780013647,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 1.1045182660018327,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 1.144316437006637,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 1.4589779789966997,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 1.601983521002694,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 1.7858305889967596,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 1.4235293370002182,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 1.5506828779980424,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 1.7727223920010147,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.11855559999821708,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.11292657100420911,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 1.8852087850027601,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.13212388600368286,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.587820371001726,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 1.8898655759985559,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.5783318710018648,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.13644640600250568,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.11051513200072804,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.4818848369977786,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.36910002000513487,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.5278650519976509,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.5249393810008769,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.11299115500150947,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.49234802999853855,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.13928188400313957,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.10447206599928904,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.2782528649986489,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.30366420099744573,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.3352862789979554,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.571675220002362,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.5031071799967322,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.07815733199822716,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.2401334950045566,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.05693644100392703,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.23019298600411275,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.22044398200523574,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.293287432003126,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.1804723870009184,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.12486618299590191,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.16581499900348717,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.029012182996666525,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.1481215300009353,
+        "error": null
+      }
+    ],
+    "infra_timeline": [
+      {
+        "ts": 52333.19212074,
+        "ws": 0,
+        "pg_conns": 1,
+        "redis_mb": 2.4628448486328125,
+        "btrfs_subvols": 115,
+        "btrfs_free_gb": 253.9843521118164
+      },
+      {
+        "ts": 52353.53390969,
+        "ws": 0,
+        "pg_conns": 1,
+        "redis_mb": 2.5122909545898438,
+        "btrfs_subvols": 138,
+        "btrfs_free_gb": 253.98433303833008
+      },
+      {
+        "ts": 52360.492511625,
+        "ws": 0,
+        "pg_conns": 1,
+        "redis_mb": 2.4798431396484375,
+        "btrfs_subvols": 140,
+        "btrfs_free_gb": 253.98435592651367
+      },
+      {
+        "ts": 52371.671834592,
+        "ws": 0,
+        "pg_conns": 1,
+        "redis_mb": 2.4817733764648438,
+        "btrfs_subvols": 140,
+        "btrfs_free_gb": 253.98435592651367
+      }
+    ]
+  }
+]

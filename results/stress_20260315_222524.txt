@@ -1,0 +1,210 @@
+pwn.college dojo stress report
+============================================================
+
+============================================================
+SCENARIO: smoke  |  1 users  |  ramp=0.0s/user  |  wall=6.8s
+============================================================
+
+-- Container lifecycle --
+  Starts    : 1/1 (100%)
+  Spin-up   : min=3.05s  p50=3.05s  max=3.05s  mean=3.05s
+  Teardown  : min=3.78s  p50=3.78s  max=3.78s
+
+  Per-user results:
+    [✓] user=001  spin=3.05s  teardown=3.78s  start_err=ok  stop_err=http_200
+
+-- Infrastructure peaks --
+  PostgreSQL : max_active_conns=1.0  db_size=1.0MB
+  Redis      : max_used=2.6MB  max_clients=30.0  max_ops/s=190.0
+  btrfs      : max_subvols=140.0  min_free=254.0GB
+  Workspaces : peak=0
+
+  Infra timeline (every 4s):
+    t=55130  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+
+-- CTFd DB load --
+  Requests  : 15/20 ok  errors=0
+  Latency   : p50=0.035s  p95=0.159s  max=0.159s
+  By endpoint:
+    /api/v1/challenges                         p50=0.264s  n=2
+    /api/v1/scoreboard                         p50=0.033s  n=5
+    /api/v1/statistics/submissions             p50=0.123s  n=3
+    /api/v1/statistics/users                   p50=0.035s  n=8
+    /api/v1/users?page=1                       p50=0.146s  n=2
+
+============================================================
+SCENARIO: baseline  |  5 users  |  ramp=0.0s/user  |  wall=10.8s
+============================================================
+
+-- Container lifecycle --
+  Starts    : 5/5 (100%)
+  Spin-up   : min=6.10s  p50=6.33s  max=6.38s  mean=6.29s
+  Teardown  : min=3.94s  p50=4.43s  max=4.49s
+
+  Per-user results:
+    [✓] user=001  spin=6.31s  teardown=4.49s  start_err=ok  stop_err=http_200
+    [✓] user=002  spin=6.38s  teardown=4.43s  start_err=ok  stop_err=http_200
+    [✓] user=003  spin=6.35s  teardown=4.49s  start_err=ok  stop_err=http_200
+    [✓] user=004  spin=6.33s  teardown=4.37s  start_err=ok  stop_err=http_200
+    [✓] user=005  spin=6.10s  teardown=3.94s  start_err=ok  stop_err=http_200
+
+-- Infrastructure peaks --
+  PostgreSQL : max_active_conns=1.0  db_size=1.0MB
+  Redis      : max_used=2.6MB  max_clients=34.0  max_ops/s=212.0
+  btrfs      : max_subvols=140.0  min_free=254.0GB
+  Workspaces : peak=0
+
+  Infra timeline (every 4s):
+    t=55184  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+    t=55197  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+
+-- CTFd DB load --
+  Requests  : 55/100 ok  errors=0
+  Latency   : p50=0.158s  p95=0.623s  max=0.691s
+  By endpoint:
+    /api/v1/challenges                         p50=0.709s  n=27
+    /api/v1/scoreboard                         p50=0.141s  n=19
+    /api/v1/statistics/submissions             p50=0.616s  n=18
+    /api/v1/statistics/users                   p50=0.128s  n=23
+    /api/v1/users?page=1                       p50=0.514s  n=13
+
+============================================================
+SCENARIO: ramp_10  |  10 users  |  ramp=0.5s/user  |  wall=9.8s
+============================================================
+
+-- Container lifecycle --
+  Starts    : 10/10 (100%)
+  Spin-up   : min=4.48s  p50=5.40s  max=5.80s  mean=5.26s
+  Teardown  : min=3.73s  p50=3.96s  max=4.21s
+
+  Per-user results:
+    [✓] user=001  spin=4.92s  teardown=3.95s  start_err=ok  stop_err=http_200
+    [✓] user=002  spin=5.72s  teardown=4.04s  start_err=ok  stop_err=http_200
+    [✓] user=003  spin=4.87s  teardown=3.83s  start_err=ok  stop_err=http_200
+    [✓] user=004  spin=4.48s  teardown=3.73s  start_err=ok  stop_err=http_200
+    [✓] user=005  spin=4.96s  teardown=4.06s  start_err=ok  stop_err=http_200
+    [✓] user=006  spin=5.32s  teardown=3.86s  start_err=ok  stop_err=http_200
+    [✓] user=007  spin=5.47s  teardown=3.75s  start_err=ok  stop_err=http_200
+    [✓] user=008  spin=5.48s  teardown=3.96s  start_err=ok  stop_err=http_200
+    [✓] user=009  spin=5.53s  teardown=4.21s  start_err=ok  stop_err=http_200
+    [✓] user=010  spin=5.80s  teardown=3.96s  start_err=ok  stop_err=http_200
+
+-- Infrastructure peaks --
+  PostgreSQL : max_active_conns=1.0  db_size=1.0MB
+  Redis      : max_used=2.6MB  max_clients=35.0  max_ops/s=514.0
+  btrfs      : max_subvols=140.0  min_free=254.0GB
+  Workspaces : peak=0
+
+  Infra timeline (every 4s):
+    t=55222  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+    t=55230  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+    t=55242  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+    t=55250  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+
+-- CTFd DB load --
+  Requests  : 110/200 ok  errors=0
+  Latency   : p50=0.285s  p95=0.877s  max=0.953s
+  By endpoint:
+    /api/v1/challenges                         p50=1.262s  n=44
+    /api/v1/scoreboard                         p50=0.255s  n=37
+    /api/v1/statistics/submissions             p50=1.002s  n=46
+    /api/v1/statistics/users                   p50=0.254s  n=38
+    /api/v1/users?page=1                       p50=0.747s  n=35
+
+============================================================
+SCENARIO: spike_10  |  10 users  |  ramp=0.0s/user  |  wall=15.3s
+============================================================
+
+-- Container lifecycle --
+  Starts    : 10/10 (100%)
+  Spin-up   : min=9.73s  p50=10.52s  max=11.17s  mean=10.56s
+  Teardown  : min=3.76s  p50=4.12s  max=4.30s
+
+  Per-user results:
+    [✓] user=001  spin=10.27s  teardown=4.05s  start_err=ok  stop_err=http_200
+    [✓] user=002  spin=10.42s  teardown=4.30s  start_err=ok  stop_err=http_200
+    [✓] user=003  spin=11.17s  teardown=4.14s  start_err=ok  stop_err=http_200
+    [✓] user=004  spin=9.73s  teardown=3.76s  start_err=ok  stop_err=http_200
+    [✓] user=005  spin=10.37s  teardown=4.09s  start_err=ok  stop_err=http_200
+    [✓] user=006  spin=10.77s  teardown=4.11s  start_err=ok  stop_err=http_200
+    [✓] user=007  spin=10.98s  teardown=4.22s  start_err=ok  stop_err=http_200
+    [✓] user=008  spin=10.61s  teardown=4.17s  start_err=ok  stop_err=http_200
+    [✓] user=009  spin=10.21s  teardown=3.93s  start_err=ok  stop_err=http_200
+    [✓] user=010  spin=11.02s  teardown=4.24s  start_err=ok  stop_err=http_200
+
+-- Infrastructure peaks --
+  PostgreSQL : max_active_conns=1.0  db_size=1.0MB
+  Redis      : max_used=2.6MB  max_clients=39.0  max_ops/s=546.0
+  btrfs      : max_subvols=140.0  min_free=254.0GB
+  Workspaces : peak=0
+
+  Infra timeline (every 4s):
+    t=55275  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+    t=55283  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+    t=55296  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+    t=55304  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+    t=55311  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+
+-- CTFd DB load --
+  Requests  : 129/200 ok  errors=0
+  Latency   : p50=0.296s  p95=0.911s  max=1.172s
+  By endpoint:
+    /api/v1/challenges                         p50=1.327s  n=33
+    /api/v1/scoreboard                         p50=0.277s  n=46
+    /api/v1/statistics/submissions             p50=0.998s  n=38
+    /api/v1/statistics/users                   p50=0.252s  n=43
+    /api/v1/users?page=1                       p50=0.830s  n=40
+
+============================================================
+SCENARIO: repeat_10  |  10 users  |  ramp=0.0s/user  |  wall=11.4s
+============================================================
+
+-- Container lifecycle --
+  Starts    : 10/10 (100%)
+  Spin-up   : min=5.64s  p50=6.61s  max=7.56s  mean=6.71s
+  Teardown  : min=3.71s  p50=3.83s  max=3.94s
+
+  Per-user results:
+    [✓] user=001  spin=6.29s  teardown=3.77s  start_err=ok  stop_err=http_200
+    [✓] user=002  spin=7.10s  teardown=3.83s  start_err=ok  stop_err=http_200
+    [✓] user=003  spin=7.56s  teardown=3.82s  start_err=ok  stop_err=http_200
+    [✓] user=004  spin=6.22s  teardown=3.88s  start_err=ok  stop_err=http_200
+    [✓] user=005  spin=6.38s  teardown=3.92s  start_err=ok  stop_err=http_200
+    [✓] user=006  spin=6.70s  teardown=3.81s  start_err=ok  stop_err=http_200
+    [✓] user=007  spin=7.53s  teardown=3.80s  start_err=ok  stop_err=http_200
+    [✓] user=008  spin=7.17s  teardown=3.89s  start_err=ok  stop_err=http_200
+    [✓] user=009  spin=5.64s  teardown=3.71s  start_err=ok  stop_err=http_200
+    [✓] user=010  spin=6.52s  teardown=3.94s  start_err=ok  stop_err=http_200
+
+-- Infrastructure peaks --
+  PostgreSQL : max_active_conns=1.0  db_size=1.0MB
+  Redis      : max_used=2.7MB  max_clients=39.0  max_ops/s=528.0
+  btrfs      : max_subvols=140.0  min_free=254.0GB
+  Workspaces : peak=0
+
+  Infra timeline (every 4s):
+    t=55332  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+    t=55342  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+    t=55349  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+    t=55357  ws=0  pg=1  redis=2.6MB  btrfs_subvols=140  btrfs_free=254.0GB
+    t=55365  ws=0  pg=1  redis=2.7MB  btrfs_subvols=140  btrfs_free=254.0GB
+
+-- CTFd DB load --
+  Requests  : 118/200 ok  errors=0
+  Latency   : p50=0.342s  p95=1.002s  max=1.166s
+  By endpoint:
+    /api/v1/challenges                         p50=1.342s  n=41
+    /api/v1/scoreboard                         p50=0.293s  n=33
+    /api/v1/statistics/submissions             p50=1.084s  n=41
+    /api/v1/statistics/users                   p50=0.283s  n=41
+    /api/v1/users?page=1                       p50=0.878s  n=44
+
+============================================================
+SUMMARY TABLE
+============================================================
+  Scenario       Users    OK%   p50 spin    p50 td    DB p50  PG peak  WS peak
+  smoke              1   100%      3.05s     3.78s    0.035s        1        0
+  baseline           5   100%      6.33s     4.43s    0.158s        1        0
+  ramp_10           10   100%      5.40s     3.96s    0.285s        1        0
+  spike_10          10   100%     10.52s     4.12s    0.296s        1        0
+  repeat_10         10   100%      6.61s     3.83s    0.342s        1        0

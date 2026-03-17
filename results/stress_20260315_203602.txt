@@ -1,0 +1,52 @@
+pwn.college dojo stress report
+============================================================
+
+============================================================
+SCENARIO: ramp_10  |  10 users  |  ramp=0.5s/user  |  wall=17.8s
+============================================================
+
+-- Container lifecycle --
+  Starts    : 10/10 (100%)
+  Spin-up   : min=4.66s  p50=5.15s  max=6.62s  mean=5.40s
+  Teardown  : min=3.77s  p50=4.05s  max=4.55s
+
+  Per-user results:
+    [✓] user=001  spin=6.24s  teardown=4.13s  start_err=ok  stop_err=http_200
+    [✓] user=002  spin=4.99s  teardown=4.23s  start_err=ok  stop_err=http_200
+    [✓] user=003  spin=4.97s  teardown=4.55s  start_err=ok  stop_err=http_200
+    [✓] user=004  spin=4.95s  teardown=4.03s  start_err=ok  stop_err=http_200
+    [✓] user=005  spin=4.66s  teardown=3.83s  start_err=ok  stop_err=http_200
+    [✓] user=006  spin=6.04s  teardown=3.77s  start_err=ok  stop_err=http_200
+    [✓] user=007  spin=6.62s  teardown=4.07s  start_err=ok  stop_err=http_200
+    [✓] user=008  spin=5.41s  teardown=3.79s  start_err=ok  stop_err=http_200
+    [✓] user=009  spin=4.78s  teardown=3.78s  start_err=ok  stop_err=http_200
+    [✓] user=010  spin=5.32s  teardown=4.10s  start_err=ok  stop_err=http_200
+
+-- Infrastructure peaks --
+  PostgreSQL : max_active_conns=1.0  db_size=1.0MB
+  Redis      : max_used=2.4MB  max_clients=21.0  max_ops/s=431.0
+  btrfs      : max_subvols=55.0  min_free=254.0GB
+  Workspaces : peak=0
+
+  Infra timeline:
+    t=48772  ws=0  pg=1  redis=2.3MB  btrfs_subvols=30  btrfs_free=254.0GB
+    t=48785  ws=0  pg=1  redis=2.3MB  btrfs_subvols=55  btrfs_free=254.0GB
+    t=48793  ws=0  pg=1  redis=2.3MB  btrfs_subvols=55  btrfs_free=254.0GB
+    t=48801  ws=0  pg=1  redis=2.4MB  btrfs_subvols=55  btrfs_free=254.0GB
+    t=48809  ws=0  pg=1  redis=2.4MB  btrfs_subvols=55  btrfs_free=254.0GB
+
+-- CTFd DB load --
+  Requests  : 112/200 ok  errors=0
+  Latency   : p50=0.306s  p95=0.606s  max=0.726s
+  By endpoint:
+    /api/v1/challenges                       p50=1.327s  n=36
+    /api/v1/scoreboard                       p50=0.266s  n=33
+    /api/v1/statistics/submissions           p50=0.939s  n=52
+    /api/v1/statistics/users                 p50=0.247s  n=36
+    /api/v1/users?page=1                     p50=0.507s  n=43
+
+============================================================
+SUMMARY TABLE
+============================================================
+  Scenario       Users    OK%   p50 spin    p50 td    DB p50  PG peak  WS peak
+  ramp_10           10   100%      5.15s     4.05s    0.306s        1        0

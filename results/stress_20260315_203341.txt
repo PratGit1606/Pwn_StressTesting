@@ -1,0 +1,44 @@
+pwn.college dojo stress report
+============================================================
+
+============================================================
+SCENARIO: baseline  |  5 users  |  ramp=0.0s/user  |  wall=39.8s
+============================================================
+
+-- Container lifecycle --
+  Starts    : 5/5 (100%)
+  Spin-up   : min=12.46s  p50=12.69s  max=12.92s  mean=12.72s
+  Teardown  : min=13.97s  p50=14.05s  max=23.41s
+
+  Per-user results:
+    [✓] user=001  spin=12.92s  teardown=13.97s  start_err=ok  stop_err=http_200
+    [✓] user=002  spin=12.89s  teardown=14.62s  start_err=ok  stop_err=http_200
+    [✓] user=003  spin=12.46s  teardown=23.41s  start_err=ok  stop_err=http_200
+    [✓] user=004  spin=12.65s  teardown=13.97s  start_err=ok  stop_err=http_200
+    [✓] user=005  spin=12.69s  teardown=14.05s  start_err=ok  stop_err=http_200
+
+-- Infrastructure peaks --
+  PostgreSQL : max_active_conns=1.0  db_size=1.0MB
+  Redis      : max_used=2.3MB  max_clients=20.0  max_ops/s=307.0
+  btrfs      : max_subvols=30.0  min_free=254.0GB
+  Workspaces : peak=0
+
+  Infra timeline:
+    t=48631  ws=0  pg=1  redis=2.3MB  btrfs_subvols=30  btrfs_free=254.0GB
+    t=48665  ws=0  pg=1  redis=2.3MB  btrfs_subvols=30  btrfs_free=254.0GB
+
+-- CTFd DB load --
+  Requests  : 61/100 ok  errors=0
+  Latency   : p50=0.183s  p95=0.397s  max=0.505s
+  By endpoint:
+    /api/v1/challenges                       p50=0.773s  n=21
+    /api/v1/scoreboard                       p50=0.161s  n=20
+    /api/v1/statistics/submissions           p50=0.658s  n=18
+    /api/v1/statistics/users                 p50=0.165s  n=20
+    /api/v1/users?page=1                     p50=0.351s  n=21
+
+============================================================
+SUMMARY TABLE
+============================================================
+  Scenario       Users    OK%   p50 spin    p50 td    DB p50  PG peak  WS peak
+  baseline           5   100%     12.69s    14.05s    0.183s        1        0

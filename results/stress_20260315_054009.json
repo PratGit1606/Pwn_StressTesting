@@ -1,0 +1,165 @@
+[
+  {
+    "label": "smoke",
+    "n_users": 1,
+    "wall_time": 12.410505220999767,
+    "containers": [
+      {
+        "user": 1,
+        "start_ok": true,
+        "stop_ok": true,
+        "spin_up_s": 7.290549081997597,
+        "teardown_s": 4.495739644000423,
+        "start_error": null,
+        "stop_error": "http_200"
+      }
+    ],
+    "infra_peaks": {
+      "pg_max_conns": 1,
+      "redis_max_mb": 1.9750442504882812,
+      "btrfs_subvols": 5,
+      "btrfs_min_free_gb": 253.9843521118164,
+      "peak_workspaces": 0
+    },
+    "db_load": [
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.05973623300087638,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.03408653900260106,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.06042612899909727,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.016422855995188,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.015061327998409979,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.014035549000254832,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/users?page=1",
+        "status": 200,
+        "latency_s": 0.017559489999257494,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.03886587099987082,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.05014085300354054,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.01808811500086449,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.014568899998266716,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.05450287700659828,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.016509473003679886,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.016992282995488495,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.0167621139989933,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.015533769998000935,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/scoreboard",
+        "status": 200,
+        "latency_s": 0.016742305000661872,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/submissions",
+        "status": 404,
+        "latency_s": 0.06346791699616006,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/challenges",
+        "status": 500,
+        "latency_s": 0.042724144004751,
+        "error": null
+      },
+      {
+        "endpoint": "/api/v1/statistics/users",
+        "status": 200,
+        "latency_s": 0.017728257000271697,
+        "error": null
+      }
+    ],
+    "infra_timeline": [
+      {
+        "ts": 42401.046578421,
+        "ws": 0,
+        "pg_conns": 1,
+        "redis_mb": 1.9750442504882812,
+        "btrfs_subvols": 5,
+        "btrfs_free_gb": 253.9843521118164
+      },
+      {
+        "ts": 42407.59616051,
+        "ws": 0,
+        "pg_conns": 1,
+        "redis_mb": 1.9725875854492188,
+        "btrfs_subvols": 5,
+        "btrfs_free_gb": 253.9843521118164
+      }
+    ]
+  }
+]

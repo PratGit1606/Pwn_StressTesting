@@ -1,0 +1,83 @@
+pwn.college dojo stress report
+============================================================
+
+============================================================
+SCENARIO: stepped_40  |  40 users  |  ramp=0.25s/user  |  wall=36.4s
+============================================================
+
+-- Container lifecycle --
+  Starts    : 20/40 (50%)
+  Spin-up   : min=2.41s  p50=3.67s  max=20.05s  mean=8.19s
+  Teardown  : min=3.47s  p50=3.82s  max=15.82s
+  Failures  :
+     20x  login_failed
+
+  Per-user results:
+    [✓] user=001  spin=2.72s  teardown=3.60s  start_err=ok  stop_err=http_200
+    [✓] user=002  spin=3.04s  teardown=3.53s  start_err=ok  stop_err=http_200
+    [✓] user=003  spin=3.01s  teardown=3.68s  start_err=ok  stop_err=http_200
+    [✓] user=004  spin=2.99s  teardown=3.52s  start_err=ok  stop_err=http_200
+    [✓] user=005  spin=3.10s  teardown=3.47s  start_err=ok  stop_err=http_200
+    [✓] user=006  spin=2.99s  teardown=3.56s  start_err=ok  stop_err=http_200
+    [✓] user=007  spin=2.83s  teardown=3.81s  start_err=ok  stop_err=http_200
+    [✓] user=008  spin=2.56s  teardown=4.08s  start_err=ok  stop_err=http_200
+    [✓] user=009  spin=2.42s  teardown=4.04s  start_err=ok  stop_err=http_200
+    [✓] user=010  spin=2.41s  teardown=4.14s  start_err=ok  stop_err=http_200
+    [✗] user=011  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=012  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=013  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=014  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=015  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=016  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=017  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=018  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=019  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=020  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=021  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=022  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=023  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✓] user=024  spin=4.23s  teardown=15.82s  start_err=ok  stop_err=http_200
+    [✓] user=025  spin=4.71s  teardown=14.93s  start_err=ok  stop_err=http_200
+    [✓] user=026  spin=5.37s  teardown=13.35s  start_err=ok  stop_err=http_200
+    [✓] user=027  spin=20.05s  teardown=3.47s  start_err=ok  stop_err=http_200
+    [✓] user=028  spin=18.27s  teardown=3.62s  start_err=ok  stop_err=http_200
+    [✓] user=029  spin=17.61s  teardown=3.88s  start_err=ok  stop_err=http_200
+    [✓] user=030  spin=17.02s  teardown=3.53s  start_err=ok  stop_err=http_200
+    [✓] user=031  spin=16.69s  teardown=4.09s  start_err=ok  stop_err=http_200
+    [✓] user=032  spin=16.08s  teardown=4.07s  start_err=ok  stop_err=http_200
+    [✓] user=033  spin=15.77s  teardown=3.84s  start_err=ok  stop_err=http_200
+    [✗] user=034  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=035  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=036  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=037  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=038  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=039  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+    [✗] user=040  spin=N/A  teardown=N/A  start_err=login_failed  stop_err=ok
+
+-- Infrastructure peaks --
+  PostgreSQL : max_active_conns=1.0  db_size=1.0MB
+  Redis      : max_used=2.5MB  max_clients=34.0  max_ops/s=553.0
+  btrfs      : max_subvols=140.0  min_free=254.0GB
+  Workspaces : peak=0
+
+  Infra timeline:
+    t=52333  ws=0  pg=1  redis=2.5MB  btrfs_subvols=115  btrfs_free=254.0GB
+    t=52354  ws=0  pg=1  redis=2.5MB  btrfs_subvols=138  btrfs_free=254.0GB
+    t=52360  ws=0  pg=1  redis=2.5MB  btrfs_subvols=140  btrfs_free=254.0GB
+    t=52372  ws=0  pg=1  redis=2.5MB  btrfs_subvols=140  btrfs_free=254.0GB
+
+-- CTFd DB load --
+  Requests  : 113/200 ok  errors=0
+  Latency   : p50=0.197s  p95=1.105s  max=1.885s
+  By endpoint:
+    /api/v1/challenges                       p50=0.871s  n=42
+    /api/v1/scoreboard                       p50=0.155s  n=33
+    /api/v1/statistics/submissions           p50=0.643s  n=45
+    /api/v1/statistics/users                 p50=0.163s  n=36
+    /api/v1/users?page=1                     p50=0.526s  n=44
+
+============================================================
+SUMMARY TABLE
+============================================================
+  Scenario       Users    OK%   p50 spin    p50 td    DB p50  PG peak  WS peak
+  stepped_40        40    50%      3.67s     3.82s    0.197s        1        0
